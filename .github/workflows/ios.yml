@@ -78,6 +78,16 @@ jobs:
           xcrun simctl launch "$UDID" "$BUNDLE" -screenshots -AppleLanguages "(en)" -AppleLocale "en_GB"
           sleep 15
           xcrun simctl io "$UDID" screenshot "screenshots/en-dark.png"
+          # Bilder till App Store-granskningen av köpen (unlock_app: låssidan, trial_2_days: välkomstrutan)
+          xcrun simctl ui "$UDID" appearance light
+          for L in en sv; do
+            for S in locked welcome; do
+              xcrun simctl terminate "$UDID" "$BUNDLE" || true
+              xcrun simctl launch "$UDID" "$BUNDLE" -screenshots -shot $S -AppleLanguages "($L)" -AppleLocale "$L"
+              sleep 12
+              xcrun simctl io "$UDID" screenshot "screenshots/kop-$S-$L.png"
+            done
+          done
 
       - uses: actions/upload-artifact@v4
         if: success()
