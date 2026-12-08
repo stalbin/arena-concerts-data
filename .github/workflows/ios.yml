@@ -80,10 +80,12 @@ jobs:
           xcrun simctl io "$UDID" screenshot "screenshots/en-dark.png"
           # Bilder till App Store-granskningen av köpen (unlock_app: låssidan, trial_2_days: välkomstrutan)
           xcrun simctl ui "$UDID" appearance light
+          # Simulatorn har inga produkter, så ett exempelpris visas (ändra om priset i App Store Connect ändras)
           for L in en sv; do
+            if [ "$L" = sv ]; then PRICE="12 kr"; else PRICE='$0.99'; fi
             for S in locked welcome; do
               xcrun simctl terminate "$UDID" "$BUNDLE" || true
-              xcrun simctl launch "$UDID" "$BUNDLE" -screenshots -shot $S -AppleLanguages "($L)" -AppleLocale "$L"
+              xcrun simctl launch "$UDID" "$BUNDLE" -screenshots -shot $S -shotPrice "$PRICE" -AppleLanguages "($L)" -AppleLocale "$L"
               sleep 12
               xcrun simctl io "$UDID" screenshot "screenshots/kop-$S-$L.png"
             done
