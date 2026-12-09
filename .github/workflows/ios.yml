@@ -123,6 +123,11 @@ jobs:
           ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
           TEAM_ID: ${{ secrets.ASC_TEAM_ID }}
         run: |
+          # Blanksteg och radbrytningar som följt med när värdena klistrades in tas bort
+          ASC_KEY_ID=$(printf '%s' "$ASC_KEY_ID" | tr -d '[:space:]')
+          ASC_ISSUER_ID=$(printf '%s' "$ASC_ISSUER_ID" | tr -d '[:space:]')
+          TEAM_ID=$(printf '%s' "$TEAM_ID" | tr -d '[:space:]')
+          echo "Längder: ASC_KEY_ID ${#ASC_KEY_ID} (ska vara 10), ASC_ISSUER_ID ${#ASC_ISSUER_ID} (36), ASC_TEAM_ID ${#TEAM_ID} (10)"
           for v in ASC_KEY_ID ASC_ISSUER_ID ASC_KEY_P8 TEAM_ID; do
             [ -n "${!v}" ] || { echo "::error::Secret saknas i det här repot: $v"; exit 1; }
           done
