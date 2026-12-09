@@ -109,6 +109,12 @@ jobs:
           # Filtren som skärmbilderna satte ska inte följa med till nästa start
           xcrun simctl terminate "$UDID" "$BUNDLE" || true
 
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: iphone-skarmbilder
+          path: kod/ios/screenshots/
+
       - name: Signera och ladda upp till TestFlight
         if: success() && inputs.testflight
         env:
@@ -121,7 +127,25 @@ jobs:
             [ -n "${!v}" ] || { echo "::error::Secret saknas i det här repot: $v"; exit 1; }
           done
           KEY="$RUNNER_TEMP/AuthKey_$ASC_KEY_ID.p8"
-          printf '%s\n' "$ASC_KEY_P8" > "$KEY"
+          # Nyckeln skrivs om till en korrekt PEM-fil, även om radbrytningarna försvann när den klistrades in som secret.
+          # Bara längd och form skrivs i loggen, aldrig själva nyckeln.
+          python3 - "$KEY" <<'PY'
+          import base64, os, re, sys
+          raw = os.environ["ASC_KEY_P8"].replace("\r", "").replace("\\n", "\n")
+          has_begin, has_end = "BEGIN PRIVATE KEY" in raw, "END PRIVATE KEY" in raw
+          body = re.sub(r"-----(BEGIN|END)[A-Z ]*-----", "", raw)
+          body = re.sub(r"[^A-Za-z0-9+/=]", "", body)
+          print(f"ASC_KEY_P8: {len(raw)} tecken, {raw.count(chr(10)) + 1} rader, BEGIN-rad: {has_begin}, END-rad: {has_end}, "
+                f"{len(body)} base64-tecken")
+          try:
+              der = base64.b64decode(body, validate=True)
+          except Exception as e:
+              sys.exit(f"::error::ASC_KEY_P8 är inte giltig base64 ({type(e).__name__}). Klistra in hela .p8-filen igen.")
+          if not der.startswith(b"\x30") or len(der) < 100:
+              sys.exit(f"::error::ASC_KEY_P8 ser inte ut som en privat nyckel ({len(der)} byte). Klistra in hela .p8-filen igen.")
+          lines = [body[i:i + 64] for i in range(0, len(body), 64)]
+          open(sys.argv[1], "w").write("-----BEGIN PRIVATE KEY-----\n" + "\n".join(lines) + "\n-----END PRIVATE KEY-----\n")
+          PY
           trap 'rm -f "$KEY"' EXIT
           AUTH=(-allowProvisioningUpdates -authenticationKeyPath "$KEY" -authenticationKeyID "$ASC_KEY_ID" -authenticationKeyIssuerID "$ASC_ISSUER_ID")
           set -o pipefail
@@ -144,12 +168,6 @@ jobs:
             -exportPath "$RUNNER_TEMP/export" "${AUTH[@]}" 2>&1 | tee export.log | grep -E "error|Upload|\*\*" \
             || { tail -40 export.log; exit 1; }
           echo "Uppladdat bygge ${{ github.run_number }}. Det syns i TestFlight efter Apples behandling (oftast 5–30 minuter)."
-
-      - uses: actions/upload-artifact@v4
-        if: success()
-        with:
-          name: iphone-skarmbilder
-          path: kod/ios/screenshots/
 
       - uses: actions/upload-artifact@v4
         if: always()
