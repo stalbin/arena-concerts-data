@@ -1,0 +1,78 @@
+# Hämtar alla arenor och festivaler varje natt och publicerar evenemang.json, som appen läser.
+# Körningen ligger här i det publika datarepot eftersom Actions-minuterna är gratis för publika repon.
+# Hämtarens kod finns i det privata repot stalbin/arenas-and-stadiums (mappen scraper/) och hämtas med
+# läsnyckeln CODE_DEPLOY_KEY (deploy key, bara läsrätt), samma som iPhone-bygget använder.
+# Det som ska bevaras mellan nätterna (cachen för "Läs mer" och listan över arenor utan konserter) ligger i cache/.
+# Kan också startas för hand: Actions → "Hämta evenemang" → Run workflow.
+name: Hämta evenemang
+
+on:
+  schedule:
+    - cron: "15 2 * * *"   # 02:15 UTC (03:15 svensk vintertid)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hamta
+  cancel-in-progress: false
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Hämta datarepot
+        uses: actions/checkout@v4
+
+      - name: Hämta koden
+        uses: actions/checkout@v4
+        with:
+          repository: stalbin/arenas-and-stadiums
+          ssh-key: ${{ secrets.CODE_DEPLOY_KEY }}
+          path: kod
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Installera
+        run: pip install -r kod/scraper/requirements.txt
+
+      - name: Lägg in förra nattens cache
+        run: |
+          # Hämtaren läser och skriver i kod/data/. Cachen härifrån går före den i kodrepot, som inte uppdateras längre.
+          mkdir -p kod/data
+          for f in beskrivningar-cache.json arenor-utan-konserter.json; do
+            if [ -f "cache/$f" ]; then cp "cache/$f" "kod/data/$f"; fi
+          done
+          cp beskrivningar.json kod/data/beskrivningar.json 2>/dev/null || true
+
+      - name: Hämta
+        env:
+          SCRAPER_WORKERS: "24"   # GitHubs maskiner har gott om minne
+          # Bara med hemligheten TICKETMASTER_API_KEY (valfri)
+          TICKETMASTER_API_KEY: ${{ secrets.TICKETMASTER_API_KEY }}
+        run: python kod/scraper/run.py
+
+      - name: Hämta korta beskrivningar till "Läs mer"
+        continue-on-error: true
+        timeout-minutes: 25
+        run: python kod/scraper/descriptions.py kod/data/evenemang.json
+
+      - name: Publicera
+        run: |
+          cp kod/data/evenemang.json evenemang.json
+          if [ -f kod/data/beskrivningar.json ]; then cp kod/data/beskrivningar.json beskrivningar.json; fi
+          cp kod/play-store/privacy-policy.md privacy-policy.md
+          mkdir -p cache
+          for f in beskrivningar-cache.json arenor-utan-konserter.json; do
+            if [ -f "kod/data/$f" ]; then cp "kod/data/$f" "cache/$f"; fi
+          done
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add evenemang.json beskrivningar.json privacy-policy.md cache/
+          if git diff --cached --quiet; then echo "Inget nytt att publicera"; exit 0; fi
+          git commit -m "Data $(date -u +%F)"
+          git push
