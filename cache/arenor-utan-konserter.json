@@ -616,6 +616,17 @@
   "error": ""
  },
  {
+  "id": "hanns-martin-schleyer-halle",
+  "name": "Hanns-Martin-Schleyer-Halle",
+  "city": "Stuttgart",
+  "country": "DE",
+  "web": "http://www.schleyerhalle.de",
+  "capacity": 15500,
+  "wikidata": "Q648057",
+  "status": "ok",
+  "error": ""
+ },
+ {
   "id": "westfalenhallen",
   "name": "Westfalenhallen",
   "city": "Dortmund",
@@ -1679,8 +1690,8 @@
   "web": "https://keio-arena.tokyo",
   "capacity": 10000,
   "wikidata": "Q21019690",
-  "status": "ok",
-  "error": ""
+  "status": "gammal-data",
+  "error": "RuntimeError: https://keio-arena.tokyo: HTTPError; https://keio-arena.tokyo/robots.txt: HTTPError; https://keio-arena.tokyo/sitemap.xml: HTTPError"
  },
  {
   "id": "komatsu-dome",
@@ -1745,8 +1756,8 @@
   "web": "http://www.aichi-kentai.com",
   "capacity": 7514,
   "wikidata": "Q3543466",
-  "status": "ok",
-  "error": ""
+  "status": "gammal-data",
+  "error": "RuntimeError: http://www.aichi-kentai.com: HTTPError; http://www.aichi-kentai.com/robots.txt: HTTPError; http://www.aichi-kentai.com/sitemap.xml: HTTPError"
  },
  {
   "id": "sekisui-heim-super-arena",
@@ -2460,8 +2471,8 @@
   "web": "http://www.rupparena.com",
   "capacity": 23500,
   "wikidata": "Q842965",
-  "status": "gammal-data",
-  "error": "RuntimeError: http://www.rupparena.com: HTTPError; http://www.rupparena.com/robots.txt: HTTPError; http://www.rupparena.com/sitemap.xml: HTTPError"
+  "status": "ok",
+  "error": ""
  },
  {
   "id": "the-palace-of-auburn-hills",
@@ -3201,17 +3212,6 @@
   "error": ""
  },
  {
-  "id": "lakefront-arena",
-  "name": "Lakefront Arena",
-  "city": "Louisiana",
-  "country": "US",
-  "web": "http://arena.uno.edu/default.aspx?hpu=1",
-  "capacity": 8933,
-  "wikidata": "Q6478725",
-  "status": "ok",
-  "error": ""
- },
- {
   "id": "worthington-arena",
   "name": "Worthington Arena",
   "city": "Montana",
@@ -3945,8 +3945,8 @@
   "web": "https://carlson-center.com",
   "capacity": 4595,
   "wikidata": "Q5042905",
-  "status": "ok",
-  "error": ""
+  "status": "gammal-data",
+  "error": "RuntimeError: https://carlson-center.com: ConnectTimeout; https://carlson-center.com/robots.txt: HTTPError; https://carlson-center.com/sitemap.xml: HTTPError"
  },
  {
   "id": "tom-and-kathleen-elam-center",
@@ -4011,8 +4011,8 @@
   "web": "https://sfrecpark.org/facilities/facility/details/Kezar-Pavilion-418",
   "capacity": 4000,
   "wikidata": "Q6398575",
-  "status": "ok",
-  "error": ""
+  "status": "gammal-data",
+  "error": "RuntimeError: https://sfrecpark.org/facilities/facility/details/Kezar-Pavilion-418: ConnectTimeout; https://sfrecpark.org/robots.txt: ConnectTimeout; https://sfrecpark.org/sitemap.xml: ConnectTimeout"
  },
  {
   "id": "avron-b-fogelman-arena-in-devlin-fieldhouse",
@@ -4099,8 +4099,8 @@
   "web": "https://cornpalace.com",
   "capacity": 3200,
   "wikidata": "Q2997434",
-  "status": "ok",
-  "error": ""
+  "status": "gammal-data",
+  "error": "RuntimeError: https://cornpalace.com: ConnectTimeout; https://cornpalace.com/robots.txt: ConnectTimeout; https://cornpalace.com/sitemap.xml: ConnectTimeout"
  },
  {
   "id": "uc-riverside-student-recreation-center",
@@ -4968,17 +4968,6 @@
   "web": "https://teatrodeverano.montevideo.gub.uy",
   "capacity": 5281,
   "wikidata": "Q6139965",
-  "status": "ok",
-  "error": ""
- },
- {
-  "id": "fox-theatre",
-  "name": "Fox Theatre",
-  "city": "Detroit",
-  "country": "US",
-  "web": "https://www.313presents.com/concerts-events/venues/fox-theatre",
-  "capacity": 5174,
-  "wikidata": "Q3080199",
   "status": "ok",
   "error": ""
  },
