@@ -117,8 +117,8 @@
   "web": "http://www.crystalhall.az",
   "capacity": 23000,
   "wikidata": "Q618714",
-  "status": "ok",
-  "error": ""
+  "status": "gammal-data",
+  "error": "RuntimeError: http://www.crystalhall.az: ConnectionError; http://www.crystalhall.az/robots.txt: ConnectionError; http://www.crystalhall.az/sitemap.xml: ConnectionError"
  },
  {
   "id": "dome",
@@ -183,8 +183,8 @@
   "web": "http://www.maracanazinho.com",
   "capacity": 11800,
   "wikidata": "Q1300456",
-  "status": "ok",
-  "error": ""
+  "status": "gammal-data",
+  "error": "RuntimeError: http://www.maracanazinho.com: ConnectionError; http://www.maracanazinho.com/robots.txt: ConnectionError"
  },
  {
   "id": "minsk-arena",
@@ -271,6 +271,17 @@
   "web": "http://www.scotiabanksaddledome.com",
   "capacity": 16605,
   "wikidata": "Q1140083",
+  "status": "ok",
+  "error": ""
+ },
+ {
+  "id": "sasktel-centre",
+  "name": "SaskTel Centre",
+  "city": "Saskatoon",
+  "country": "CA",
+  "web": "http://www.sasktelcentre.com",
+  "capacity": 15195,
+  "wikidata": "Q1139421",
   "status": "ok",
   "error": ""
  },
@@ -854,8 +865,8 @@
   "web": "https://stadthalle-bremerhaven.de",
   "capacity": 4200,
   "wikidata": "Q2327231",
-  "status": "ok",
-  "error": ""
+  "status": "gammal-data",
+  "error": "RuntimeError: https://stadthalle-bremerhaven.de: ConnectTimeout; https://stadthalle-bremerhaven.de/robots.txt: ConnectTimeout; https://stadthalle-bremerhaven.de/sitemap.xml: ConnectTimeout"
  },
  {
   "id": "uni-halle",
@@ -968,6 +979,17 @@
   "error": "RuntimeError: https://www.parkarena.dk: ConnectionError; https://www.parkarena.dk/robots.txt: ConnectionError; https://www.parkarena.dk/sitemap.xml: ConnectionError"
  },
  {
+  "id": "k-b-hallen",
+  "name": "K.B. Hallen",
+  "city": "Frederiksberg",
+  "country": "DK",
+  "web": "http://www.kbhallen.dk",
+  "capacity": 4500,
+  "wikidata": "Q3496201",
+  "status": "ok",
+  "error": ""
+ },
+ {
   "id": "linnahall",
   "name": "Linnahall",
   "city": "Tallinn",
@@ -999,6 +1021,17 @@
   "wikidata": "Q1684038",
   "status": "gammal-data",
   "error": "RuntimeError: http://www.buesa-arena.com: ConnectTimeout; http://www.buesa-arena.com/robots.txt: ConnectTimeout; http://www.buesa-arena.com/sitemap.xml: ConnectTimeout"
+ },
+ {
+  "id": "palacio-deportes-jose-maria-martin-carpena",
+  "name": "Palacio Deportes José María Martín Carpena",
+  "city": "Málaga",
+  "country": "ES",
+  "web": "https://www.malagadeporteyeventos.com",
+  "capacity": 14000,
+  "wikidata": "Q1668721",
+  "status": "ok",
+  "error": ""
  },
  {
   "id": "madrid-arena",
@@ -1096,6 +1129,17 @@
   "web": "https://gatoradecenter.fi",
   "capacity": 11820,
   "wikidata": "Q1278629",
+  "status": "gammal-data",
+  "error": "RuntimeError: https://gatoradecenter.fi: HTTPError; https://gatoradecenter.fi/robots.txt: HTTPError; https://gatoradecenter.fi/sitemap.xml: HTTPError"
+ },
+ {
+  "id": "espoo-metro-areena",
+  "name": "Espoo Metro Areena",
+  "city": "Espoo",
+  "country": "FI",
+  "web": "https://www.metroareena.fi",
+  "capacity": 8000,
+  "wikidata": "Q808694",
   "status": "ok",
   "error": ""
  },
@@ -1107,8 +1151,8 @@
   "web": "https://www.liikuntahallit.fi/liikuntapaikat/jaahallit/pohjantahti-areena",
   "capacity": 5360,
   "wikidata": "Q382881",
-  "status": "ok",
-  "error": ""
+  "status": "gammal-data",
+  "error": "RuntimeError: https://www.liikuntahallit.fi/liikuntapaikat/jaahallit/pohjantahti-areena: ConnectionError; https://www.liikuntahallit.fi/robots.txt: ConnectionError; https://www.liikuntahallit.fi/sitemap.xml: ConnectionError"
  },
  {
   "id": "kuopio-ice-hall",
@@ -1129,8 +1173,8 @@
   "web": "https://www.ikh-areena.fi",
   "capacity": 5000,
   "wikidata": "Q116695526",
-  "status": "ok",
-  "error": ""
+  "status": "gammal-data",
+  "error": "RuntimeError: https://www.ikh-areena.fi: SSLError; https://www.ikh-areena.fi/robots.txt: SSLError; https://www.ikh-areena.fi/sitemap.xml: SSLError"
  },
  {
   "id": "palais-des-sports-pierre-mendes-france",
@@ -1195,8 +1239,8 @@
   "web": "http://www.parc-expo42.com",
   "capacity": 4200,
   "wikidata": "Q61854470",
-  "status": "ok",
-  "error": ""
+  "status": "gammal-data",
+  "error": "RuntimeError: http://www.parc-expo42.com: ConnectTimeout; http://www.parc-expo42.com/robots.txt: ConnectTimeout; http://www.parc-expo42.com/sitemap.xml: ConnectTimeout"
  },
  {
   "id": "gravelines-sportica",
@@ -1360,8 +1404,8 @@
   "web": "http://darena.hu",
   "capacity": 12880,
   "wikidata": "Q25454740",
-  "status": "ok",
-  "error": ""
+  "status": "gammal-data",
+  "error": "RuntimeError: http://darena.hu: ReadTimeout; http://darena.hu/robots.txt: ReadTimeout; http://darena.hu/sitemap.xml: ReadTimeout"
  },
  {
   "id": "laszlo-papp-budapest-sports-arena",
@@ -1503,8 +1547,8 @@
   "web": "https://palazzowanny.it",
   "capacity": 5000,
   "wikidata": "Q106966121",
-  "status": "ok",
-  "error": ""
+  "status": "gammal-data",
+  "error": "RuntimeError: https://palazzowanny.it: ConnectTimeout; https://palazzowanny.it/robots.txt: ConnectTimeout; https://palazzowanny.it/sitemap.xml: ConnectTimeout"
  },
  {
   "id": "palapanini",
@@ -1573,17 +1617,6 @@
   "error": ""
  },
  {
-  "id": "yokohama-arena",
-  "name": "Yokohama Arena",
-  "city": "Yokohama",
-  "country": "JP",
-  "web": "https://www.yokohama-arena.co.jp",
-  "capacity": 17000,
-  "wikidata": "Q1196914",
-  "status": "ok",
-  "error": ""
- },
- {
   "id": "ig-arena",
   "name": "IG Arena",
   "city": "Meijō 1-chōme",
@@ -1602,8 +1635,8 @@
   "web": "https://www.osaka-johall.com",
   "capacity": 13456,
   "wikidata": "Q1092700",
-  "status": "ok",
-  "error": ""
+  "status": "gammal-data",
+  "error": "RuntimeError: https://www.osaka-johall.com: ConnectTimeout; https://www.osaka-johall.com/robots.txt: ConnectTimeout; https://www.osaka-johall.com/sitemap.xml: ConnectTimeout"
  },
  {
   "id": "yoyogi-national-gymnasium",
@@ -1646,8 +1679,8 @@
   "web": "https://www.nagano-mwave.co.jp/m_wave",
   "capacity": 10000,
   "wikidata": "Q672924",
-  "status": "ok",
-  "error": ""
+  "status": "gammal-data",
+  "error": "RuntimeError: https://www.nagano-mwave.co.jp/m_wave: ConnectTimeout; https://www.nagano-mwave.co.jp/robots.txt: ConnectTimeout; https://www.nagano-mwave.co.jp/sitemap.xml: ConnectTimeout"
  },
  {
   "id": "sun-dome-fukui",
@@ -1735,7 +1768,7 @@
   "capacity": 8000,
   "wikidata": "Q7105594",
   "status": "gammal-data",
-  "error": "RuntimeError: http://www.furitutaiikukaikan.jp: ConnectTimeout; http://www.furitutaiikukaikan.jp/robots.txt: ConnectTimeout; http://www.furitutaiikukaikan.jp/sitemap.xml: ConnectTimeout"
+  "error": "RuntimeError: http://www.furitutaiikukaikan.jp: ConnectionError; http://www.furitutaiikukaikan.jp/robots.txt: ConnectionError; http://www.furitutaiikukaikan.jp/sitemap.xml: ConnectionError"
  },
  {
   "id": "world-memorial-hall",
@@ -1844,8 +1877,8 @@
   "web": "http://www.zaidan-hakodate.com/arena",
   "capacity": 5000,
   "wikidata": "Q20743529",
-  "status": "ok",
-  "error": ""
+  "status": "gammal-data",
+  "error": "RuntimeError: http://www.zaidan-hakodate.com/arena: ConnectTimeout; http://www.zaidan-hakodate.com/robots.txt: ConnectTimeout; http://www.zaidan-hakodate.com/sitemap.xml: ConnectTimeout"
  },
  {
   "id": "ishikawa-sports-center",
@@ -1856,7 +1889,7 @@
   "capacity": 5000,
   "wikidata": "Q6080295",
   "status": "gammal-data",
-  "error": "RuntimeError: http://www.ishikawa-spc.jp: HTTPError; http://www.ishikawa-spc.jp/robots.txt: HTTPError; http://www.ishikawa-spc.jp/sitemap.xml: HTTPError"
+  "error": "RuntimeError: http://www.ishikawa-spc.jp: ConnectTimeout; http://www.ishikawa-spc.jp/robots.txt: ConnectTimeout; http://www.ishikawa-spc.jp/sitemap.xml: ConnectTimeout"
  },
  {
   "id": "yokohama-cultural-gymnasium",
@@ -2075,8 +2108,8 @@
   "web": "https://arena-larvik.no",
   "capacity": 4000,
   "wikidata": "Q3351892",
-  "status": "ok",
-  "error": ""
+  "status": "gammal-data",
+  "error": "RuntimeError: https://arena-larvik.no: ConnectTimeout; https://arena-larvik.no/robots.txt: ConnectTimeout; https://arena-larvik.no/sitemap.xml: ConnectTimeout"
  },
  {
   "id": "claudelands-arena",
@@ -2296,7 +2329,7 @@
   "capacity": 7200,
   "wikidata": "Q2582782",
   "status": "gammal-data",
-  "error": "RuntimeError: https://sport.center: SSLError; https://sport.center/robots.txt: SSLError; https://sport.center/sitemap.xml: SSLError"
+  "error": "RuntimeError: https://sport.center: ConnectTimeout; https://sport.center/robots.txt: ConnectTimeout; https://sport.center/sitemap.xml: ConnectTimeout"
  },
  {
   "id": "platinum-arena",
@@ -2306,8 +2339,8 @@
   "web": "http://www.platinumarena.ru",
   "capacity": 7100,
   "wikidata": "Q1349703",
-  "status": "gammal-data",
-  "error": "RuntimeError: http://www.platinumarena.ru: ConnectTimeout; http://www.platinumarena.ru/robots.txt: ConnectTimeout; http://www.platinumarena.ru/sitemap.xml: ConnectTimeout"
+  "status": "ok",
+  "error": ""
  },
  {
   "id": "platinum-arena-krasnoyarsk",
@@ -2328,8 +2361,8 @@
   "web": "https://www.yubi.ru",
   "capacity": 7012,
   "wikidata": "Q953885",
-  "status": "ok",
-  "error": ""
+  "status": "gammal-data",
+  "error": "RuntimeError: https://www.yubi.ru: ConnectTimeout; https://www.yubi.ru/robots.txt: ConnectTimeout; https://www.yubi.ru/sitemap.xml: ConnectTimeout"
  },
  {
   "id": "lada-arena",
@@ -2339,8 +2372,8 @@
   "web": "http://tlt-arena.ru",
   "capacity": 6600,
   "wikidata": "Q6469222",
-  "status": "gammal-data",
-  "error": "RuntimeError: http://tlt-arena.ru: ConnectionError; http://tlt-arena.ru/robots.txt: ConnectionError; http://tlt-arena.ru/sitemap.xml: ConnectionError"
+  "status": "ok",
+  "error": ""
  },
  {
   "id": "mytishchi-arena",
@@ -2471,8 +2504,8 @@
   "web": "http://www.rupparena.com",
   "capacity": 23500,
   "wikidata": "Q842965",
-  "status": "ok",
-  "error": ""
+  "status": "gammal-data",
+  "error": "RuntimeError: http://www.rupparena.com: HTTPError; http://www.rupparena.com/robots.txt: HTTPError; http://www.rupparena.com/sitemap.xml: HTTPError"
  },
  {
   "id": "the-palace-of-auburn-hills",
@@ -2563,17 +2596,6 @@
   "error": ""
  },
  {
-  "id": "bridgestone-arena",
-  "name": "Bridgestone Arena",
-  "city": "Nashville",
-  "country": "US",
-  "web": "http://www.bridgestonearena.com",
-  "capacity": 19395,
-  "wikidata": "Q302869",
-  "status": "ok",
-  "error": ""
- },
- {
   "id": "sap-center",
   "name": "SAP Center",
   "city": "San Jose",
@@ -2638,6 +2660,17 @@
   "wikidata": "Q1421377",
   "status": "gammal-data",
   "error": "RuntimeError: http://www.gilariverarena.com: HTTPError; http://www.gilariverarena.com/robots.txt: HTTPError; http://www.gilariverarena.com/sitemap.xml: HTTPError"
+ },
+ {
+  "id": "kia-center",
+  "name": "Kia Center",
+  "city": "Orlando",
+  "country": "US",
+  "web": "https://www.kiacenter.com",
+  "capacity": 18846,
+  "wikidata": "Q481795",
+  "status": "ok",
+  "error": ""
  },
  {
   "id": "thomas-mack-center",
@@ -2724,6 +2757,17 @@
   "web": "https://www.toyotacenter.com",
   "capacity": 18023,
   "wikidata": "Q1166157",
+  "status": "ok",
+  "error": ""
+ },
+ {
+  "id": "climate-pledge-arena",
+  "name": "Climate Pledge Arena",
+  "city": "Seattle",
+  "country": "US",
+  "web": "http://www.climatepledgearena.com",
+  "capacity": 18000,
+  "wikidata": "Q977529",
   "status": "ok",
   "error": ""
  },
@@ -2926,6 +2970,17 @@
   "error": ""
  },
  {
+  "id": "cow-palace",
+  "name": "Cow Palace",
+  "city": "San Francisco",
+  "country": "US",
+  "web": "http://www.cowpalace.com",
+  "capacity": 12953,
+  "wikidata": "Q604015",
+  "status": "ok",
+  "error": ""
+ },
+ {
   "id": "pauley-pavilion",
   "name": "Pauley Pavilion",
   "city": "Los Angeles",
@@ -3025,6 +3080,17 @@
   "error": ""
  },
  {
+  "id": "yuengling-center",
+  "name": "Yuengling Center",
+  "city": "Tampa",
+  "country": "US",
+  "web": "https://www.yuenglingcenter.com",
+  "capacity": 10411,
+  "wikidata": "Q7866414",
+  "status": "ok",
+  "error": ""
+ },
+ {
   "id": "wintrust-arena",
   "name": "Wintrust Arena",
   "city": "",
@@ -3091,6 +3157,17 @@
   "error": ""
  },
  {
+  "id": "maverik-center",
+  "name": "Maverik Center",
+  "city": "West Valley City",
+  "country": "US",
+  "web": "http://www.maverikcenter.com",
+  "capacity": 10100,
+  "wikidata": "Q1911946",
+  "status": "ok",
+  "error": ""
+ },
+ {
   "id": "d-c-armory",
   "name": "D.C. Armory",
   "city": "Washington, D.C.",
@@ -3143,7 +3220,7 @@
   "capacity": 9852,
   "wikidata": "Q1568947",
   "status": "gammal-data",
-  "error": "RuntimeError: http://www.verizonwirelessarena.com: ConnectTimeout; http://www.verizonwirelessarena.com/robots.txt: ConnectTimeout; http://www.verizonwirelessarena.com/sitemap.xml: ConnectTimeout"
+  "error": "RuntimeError: http://www.verizonwirelessarena.com: ConnectionError; http://www.verizonwirelessarena.com/robots.txt: ConnectionError; http://www.verizonwirelessarena.com/sitemap.xml: ConnectionError"
  },
  {
   "id": "nashville-municipal-auditorium",
@@ -3212,6 +3289,17 @@
   "error": ""
  },
  {
+  "id": "lakefront-arena",
+  "name": "Lakefront Arena",
+  "city": "Louisiana",
+  "country": "US",
+  "web": "http://arena.uno.edu/default.aspx?hpu=1",
+  "capacity": 8933,
+  "wikidata": "Q6478725",
+  "status": "ok",
+  "error": ""
+ },
+ {
   "id": "worthington-arena",
   "name": "Worthington Arena",
   "city": "Montana",
@@ -3220,7 +3308,7 @@
   "capacity": 8900,
   "wikidata": "Q8037239",
   "status": "gammal-data",
-  "error": "RuntimeError: http://brickbreeden.com: ConnectTimeout; http://brickbreeden.com/robots.txt: ConnectTimeout; http://brickbreeden.com/sitemap.xml: ConnectTimeout"
+  "error": "RuntimeError: http://brickbreeden.com: ConnectionError; http://brickbreeden.com/robots.txt: ConnectionError; http://brickbreeden.com/sitemap.xml: ConnectionError"
  },
  {
   "id": "george-gervin-gameabove-center",
@@ -3825,7 +3913,7 @@
   "capacity": 5002,
   "wikidata": "Q2946298",
   "status": "gammal-data",
-  "error": "RuntimeError: http://www.centurylinkarenaboise.com: ConnectTimeout; http://www.centurylinkarenaboise.com/robots.txt: ConnectTimeout; http://www.centurylinkarenaboise.com/sitemap.xml: ConnectTimeout"
+  "error": "RuntimeError: http://www.centurylinkarenaboise.com: ConnectionError; http://www.centurylinkarenaboise.com/robots.txt: ConnectionError; http://www.centurylinkarenaboise.com/sitemap.xml: ConnectionError"
  },
  {
   "id": "walter-pyramid",
@@ -3945,8 +4033,8 @@
   "web": "https://carlson-center.com",
   "capacity": 4595,
   "wikidata": "Q5042905",
-  "status": "gammal-data",
-  "error": "RuntimeError: https://carlson-center.com: ConnectTimeout; https://carlson-center.com/robots.txt: HTTPError; https://carlson-center.com/sitemap.xml: HTTPError"
+  "status": "ok",
+  "error": ""
  },
  {
   "id": "tom-and-kathleen-elam-center",
@@ -4011,8 +4099,8 @@
   "web": "https://sfrecpark.org/facilities/facility/details/Kezar-Pavilion-418",
   "capacity": 4000,
   "wikidata": "Q6398575",
-  "status": "gammal-data",
-  "error": "RuntimeError: https://sfrecpark.org/facilities/facility/details/Kezar-Pavilion-418: ConnectTimeout; https://sfrecpark.org/robots.txt: ConnectTimeout; https://sfrecpark.org/sitemap.xml: ConnectTimeout"
+  "status": "ok",
+  "error": ""
  },
  {
   "id": "avron-b-fogelman-arena-in-devlin-fieldhouse",
@@ -4099,8 +4187,8 @@
   "web": "https://cornpalace.com",
   "capacity": 3200,
   "wikidata": "Q2997434",
-  "status": "gammal-data",
-  "error": "RuntimeError: https://cornpalace.com: ConnectTimeout; https://cornpalace.com/robots.txt: ConnectTimeout; https://cornpalace.com/sitemap.xml: ConnectTimeout"
+  "status": "ok",
+  "error": ""
  },
  {
   "id": "uc-riverside-student-recreation-center",
@@ -4246,6 +4334,17 @@
   "error": ""
  },
  {
+  "id": "chicago-theatre",
+  "name": "Chicago Theatre",
+  "city": "Chicago",
+  "country": "US",
+  "web": "https://www.msg.com/the-chicago-theatre",
+  "capacity": 3600,
+  "wikidata": "",
+  "status": "ok",
+  "error": ""
+ },
+ {
   "id": "tanglewood",
   "name": "Tanglewood (Koussevitzky Music Shed)",
   "city": "Lenox",
@@ -4297,8 +4396,8 @@
   "web": "https://www.teatrocaupolican.cl",
   "capacity": 5000,
   "wikidata": "",
-  "status": "ok",
-  "error": ""
+  "status": "gammal-data",
+  "error": "RuntimeError: https://www.teatrocaupolican.cl: ConnectionError; https://www.teatrocaupolican.cl/robots.txt: ConnectionError; https://www.teatrocaupolican.cl/sitemap.xml: ConnectionError"
  },
  {
   "id": "monumental-stadium-buenos-aires",
@@ -4528,8 +4627,8 @@
   "web": "https://geba.org.ar/sede-jorge-newbery",
   "capacity": 18000,
   "wikidata": "Q1993719",
-  "status": "gammal-data",
-  "error": "RuntimeError: https://geba.org.ar/sede-jorge-newbery: HTTPError; https://geba.org.ar/robots.txt: HTTPError; https://geba.org.ar/sitemap.xml: HTTPError"
+  "status": "ok",
+  "error": ""
  },
  {
   "id": "birmingham-jefferson-convention-complex",
@@ -4594,6 +4693,17 @@
   "web": "http://www.le-galaxie.fr",
   "capacity": 12200,
   "wikidata": "Q937938",
+  "status": "ok",
+  "error": ""
+ },
+ {
+  "id": "zenith-de-strasbourg",
+  "name": "Zénith de Strasbourg",
+  "city": "Eckbolsheim",
+  "country": "FR",
+  "web": "http://www.zenith-strasbourg.fr",
+  "capacity": 12079,
+  "wikidata": "Q3576491",
   "status": "ok",
   "error": ""
  },
@@ -4924,8 +5034,8 @@
   "web": "http://www.ora.com.tr",
   "capacity": 6300,
   "wikidata": "Q7099206",
-  "status": "ok",
-  "error": ""
+  "status": "gammal-data",
+  "error": "RuntimeError: http://www.ora.com.tr: ReadTimeout; http://www.ora.com.tr/robots.txt: ReadTimeout; http://www.ora.com.tr/sitemap.xml: ReadTimeout"
  },
  {
   "id": "stade-couvert-regional",
@@ -5012,8 +5122,8 @@
   "web": "https://a2.fm",
   "capacity": 5000,
   "wikidata": "Q106814839",
-  "status": "ok",
-  "error": ""
+  "status": "gammal-data",
+  "error": "RuntimeError: https://a2.fm: ConnectTimeout; https://a2.fm/robots.txt: ConnectTimeout; https://a2.fm/sitemap.xml: ConnectTimeout"
  },
  {
   "id": "hi-ibiza",
@@ -5353,8 +5463,8 @@
   "web": "http://www.puccinifestival.it",
   "capacity": 3116,
   "wikidata": "Q3774978",
-  "status": "ok",
-  "error": ""
+  "status": "gammal-data",
+  "error": "RuntimeError: http://www.puccinifestival.it: ConnectionError; http://www.puccinifestival.it/robots.txt: ConnectionError; http://www.puccinifestival.it/sitemap.xml: ConnectionError"
  },
  {
   "id": "edinburgh-playhouse",
@@ -5364,8 +5474,8 @@
   "web": "https://www.atgtickets.com/venues/edinburgh-playhouse",
   "capacity": 3059,
   "wikidata": "Q5338244",
-  "status": "gammal-data",
-  "error": "RuntimeError: https://www.atgtickets.com/venues/edinburgh-playhouse: HTTPError; https://www.atgtickets.com/robots.txt: HTTPError; https://www.atgtickets.com/sitemap.xml: HTTPError"
+  "status": "ok",
+  "error": ""
  },
  {
   "id": "loew-s-jersey-theatre",
