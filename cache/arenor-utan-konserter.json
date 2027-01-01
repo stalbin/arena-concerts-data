@@ -2339,8 +2339,8 @@
   "web": "http://tlt-arena.ru",
   "capacity": 6600,
   "wikidata": "Q6469222",
-  "status": "gammal-data",
-  "error": "RuntimeError: http://tlt-arena.ru: ConnectionError; http://tlt-arena.ru/robots.txt: ConnectionError; http://tlt-arena.ru/sitemap.xml: ConnectionError"
+  "status": "ok",
+  "error": ""
  },
  {
   "id": "mytishchi-arena",
@@ -3538,8 +3538,8 @@
   "web": "http://www.erieinsurancearena.com",
   "capacity": 6500,
   "wikidata": "Q3262284",
-  "status": "ok",
-  "error": ""
+  "status": "gammal-data",
+  "error": "RuntimeError: http://www.erieinsurancearena.com: HTTPError; http://www.erieinsurancearena.com/robots.txt: HTTPError; http://www.erieinsurancearena.com/sitemap.xml: HTTPError"
  },
  {
   "id": "genesis-convention-center",
@@ -4099,17 +4099,6 @@
   "web": "https://augustajags.com/sports/2021/6/16/information-facilities-christenberry-fieldhouse.aspx",
   "capacity": 3207,
   "wikidata": "Q5109163",
-  "status": "ok",
-  "error": ""
- },
- {
-  "id": "corn-palace",
-  "name": "Corn Palace",
-  "city": "South Dakota",
-  "country": "US",
-  "web": "https://cornpalace.com",
-  "capacity": 3200,
-  "wikidata": "Q2997434",
   "status": "ok",
   "error": ""
  },
