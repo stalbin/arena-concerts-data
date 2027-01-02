@@ -1272,8 +1272,8 @@
   "web": "https://www.motorpointarenanottingham.com",
   "capacity": 10500,
   "wikidata": "Q15207459",
-  "status": "gammal-data",
-  "error": "RuntimeError: https://www.motorpointarenanottingham.com: HTTPError; https://www.motorpointarenanottingham.com/robots.txt: HTTPError; https://www.motorpointarenanottingham.com/sitemap.xml: HTTPError"
+  "status": "ok",
+  "error": ""
  },
  {
   "id": "copper-box-arena",
@@ -2306,8 +2306,8 @@
   "web": "http://www.platinumarena.ru",
   "capacity": 7100,
   "wikidata": "Q1349703",
-  "status": "gammal-data",
-  "error": "RuntimeError: http://www.platinumarena.ru: ConnectTimeout; http://www.platinumarena.ru/robots.txt: ConnectTimeout; http://www.platinumarena.ru/sitemap.xml: ConnectTimeout"
+  "status": "ok",
+  "error": ""
  },
  {
   "id": "platinum-arena-krasnoyarsk",
@@ -4507,7 +4507,7 @@
   "capacity": 20000,
   "wikidata": "Q24912661",
   "status": "gammal-data",
-  "error": "RuntimeError: http://odysseus.culture.gr/h/2/eh251.jsp?obj_id=733: ConnectTimeout; http://odysseus.culture.gr/robots.txt: ConnectTimeout; http://odysseus.culture.gr/sitemap.xml: ConnectTimeout"
+  "error": "RuntimeError: http://odysseus.culture.gr/h/2/eh251.jsp?obj_id=733: ConnectTimeout; http://odysseus.culture.gr/robots.txt: ConnectTimeout"
  },
  {
   "id": "merriweather-post-pavilion",
